@@ -1,0 +1,43 @@
+# Build files
+build/
+devel/
+install/
+log/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Binary files
+*.o
+*.so
+*.a
+*.out
+*.bin
+*.elf
+*.pdb
+*.lib
+*.dll
+*.exe
+
+# Runtime data
+.ros/
+*.bag
+*.db
+*.pcd
+*.ply
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System files
+.DS_Store
